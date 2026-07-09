@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>AURUM — Guide · How this was built</title>
-<meta name="description" content="How the AURUM site was designed and built with Fable: a canvas gold-dust field, a metallic wordmark sweep, a CSS/SVG watch dial, and GitHub Pages." />
+<meta name="description" content="How the AURUM site was designed and built with Formwork: a canvas gold-dust field, a metallic wordmark sweep, a CSS/SVG watch dial, and GitHub Pages." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
@@ -46,7 +46,7 @@
 
   <span class="tag">Build guide · Site 22 of 25</span>
   <h1>A watch house, rendered in <em>gold dust</em>.</h1>
-  <p class="lede">AURUM is one of 25 sites designed and built by Fable to demonstrate web design,
+  <p class="lede">AURUM is one of 25 sites designed and built by Formwork to demonstrate web design,
     motion, and restraint. Here is exactly how this one was made — and how you can rebuild it.</p>
 
   <h2>The idea</h2>
@@ -97,8 +97,8 @@ ctx.arc(m.x, m.y, glow, 0, Math.PI * 2); ctx.fill();</code></pre>
   <h2>Ship it on GitHub Pages</h2>
   <p>Every site here is static, so hosting is three commands:</p>
   <pre><code>git init -b main && git add -A && git commit -m "ship"
-gh repo create fable-aurum --public --source=. --push
-gh api --method POST /repos/OWNER/fable-aurum/pages \
+gh repo create formwork-aurum --public --source=. --push
+gh api --method POST /repos/OWNER/formwork-aurum/pages \
   -f 'source[branch]=main' -f 'source[path]=/'</code></pre>
   <p>Use <strong>relative paths</strong> (<code>./main.js</code>, not <code>/main.js</code>) because project
     Pages live under <code>/repo-name/</code>. Add an empty <code>.nojekyll</code> file so every asset serves verbatim.</p>
@@ -108,7 +108,7 @@ gh api --method POST /repos/OWNER/fable-aurum/pages \
     and static hosting. The other 24 sites each swap the central technique — shaders, kinetic type,
     3D scenes — but the discipline is the same.</p>
 
-  <footer>Designed &amp; built by <strong>Fable</strong> · Part of a 25-site showcase · <a href="../">Return to AURUM →</a></footer>
+  <footer>Designed &amp; built by <strong>Formwork</strong> · Part of a 25-site showcase · <a href="../">Return to AURUM →</a></footer>
 </div>
 </body>
 </html>
