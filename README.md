@@ -6,21 +6,21 @@
 <p><strong>Luxury maison — gold particles + a rendered watch dial.</strong></p>
 
 <p>
-  <a href="https://bswxyz.github.io/formwork-aurum/"><img alt="Live demo" src="https://img.shields.io/badge/demo-live-8b5cf6?style=flat-square&labelColor=1a1a1a"></a>
+  <a href="https://shellcat-com.github.io/formwork-aurum/"><img alt="Live demo" src="https://img.shields.io/badge/demo-live-8b5cf6?style=flat-square&labelColor=1a1a1a"></a>
   <img alt="Family" src="https://img.shields.io/badge/family-Formwork-ec4899?style=flat-square&labelColor=1a1a1a">
   <img alt="Stack" src="https://img.shields.io/badge/stack-HTML%2FJS-f5a623?style=flat-square&labelColor=1a1a1a">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square&labelColor=1a1a1a"></a>
 </p>
 
 <p>
-  <a href="https://bswxyz.github.io/formwork-aurum/"><b>Live demo</b></a>
+  <a href="https://shellcat-com.github.io/formwork-aurum/"><b>Live demo</b></a>
   &nbsp;·&nbsp;
-  <a href="https://bswxyz.github.io/formwork-aurum/guide/">Build notes</a>
+  <a href="https://shellcat-com.github.io/formwork-aurum/guide/">Build notes</a>
   &nbsp;·&nbsp;
   <a href="https://parable-three.vercel.app/templates">More templates</a>
 </p>
 
-<a href="https://bswxyz.github.io/formwork-aurum/">
+<a href="https://shellcat-com.github.io/formwork-aurum/">
   <img src=".github/preview.jpg" alt="Aurum — live preview" width="100%">
 </a>
 
@@ -29,11 +29,11 @@
 **Use this template** — copy the source into a new project:
 
 ```bash
-npx degit bswxyz/formwork-aurum my-app
+npx degit shellcat-com/formwork-aurum my-app
 ```
 
 
-**Live demo → https://bswxyz.github.io/formwork-aurum/** · [How it was built](https://bswxyz.github.io/formwork-aurum/guide/)
+**Live demo → https://shellcat-com.github.io/formwork-aurum/** · [How it was built](https://shellcat-com.github.io/formwork-aurum/guide/)
 
 > A haute-horlogerie maison: drifting gold particles, a metallic gradient wordmark, a rendered watch dial.
 
@@ -61,7 +61,7 @@ works under *any* repo name with zero configuration.
 <summary>Prefer the command line?</summary>
 
 ```bash
-gh repo create my-site --template bswxyz/formwork-aurum --public --clone
+gh repo create my-site --template shellcat-com/formwork-aurum --public --clone
 cd my-site
 gh api --method POST /repos/YOUR-USERNAME/my-site/pages \
   -f 'source[branch]=main' -f 'source[path]=/'
@@ -100,4 +100,4 @@ guide/index.html  how-it-works write-up (optional — yours to keep or delete)
 
 [MIT](LICENSE) — free for personal and commercial use, no attribution required
 (a link back is always appreciated). Part of **FORMWORK** — a collection of
-25 free website templates: **[the full gallery →](https://bswxyz.github.io/formwork/)**
+25 free website templates: **[the full gallery →](https://shellcat-com.github.io/formwork/)**
